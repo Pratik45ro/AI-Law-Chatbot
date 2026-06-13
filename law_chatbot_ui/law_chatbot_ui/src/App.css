@@ -1,0 +1,64 @@
+/* Layout */
+.page { background: #ffffff; color: #1f1f1f; }
+.container { max-width: 960px; margin: 0 auto; padding: 24px 16px; }
+
+/* Top navbar */
+.navbar { background: #703B3B; }
+.nav-inner { display: flex; align-items: center; justify-content: space-between; padding: 8px 16px; }
+.nav-links { display: flex; list-style: none; gap: 24px; margin: 0; padding: 0; }
+.nav-links a { color: #fff; text-decoration: none; font-weight: 600; font-size: 14px; }
+.brand { color: #fff; font-weight: 800; font-size: 20px; }
+
+/* Header banner with brand */
+.header-banner { background: #A18D6D; padding: 48px 0; text-align: center; }
+.brand-lg { color: #1f1f1f; font-size: 32px; font-weight: 800; }
+
+/* Hero title */
+.hero-title { font-family: Georgia, 'Times New Roman', serif; font-weight: 800; text-align: center; margin: 32px 0 12px; }
+
+/* Badges */
+.badges { display: flex; flex-wrap: wrap; gap: 16px; justify-content: center; margin: 0 0 20px; padding: 0; list-style: none; }
+.badge-item { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; }
+.badge-icon { color: #c85a54; font-size: 10px; }
+
+/* Chat widget */
+.chat { border: 1px solid #703B3B; border-radius: 6px; overflow: hidden; background: #703B3B; }
+.chat-header { background: #703B3B; display: flex; align-items: center; justify-content: space-between; padding: 6px 10px; }
+.chat-btn { background: transparent; border: none; font-size: 16px; cursor: pointer; color:#fff }
+.chat-controls { display: flex; gap: 8px; }
+.chat-body { background: #000; height: 400px; padding: 16px; overflow: auto; }
+.bot-bubble { display: inline-block; background: #FDE7B3; color: #1f1f1f; padding: 8px 12px; border-radius: 12px; font-size: 16px; }
+.chat-input { display: flex; align-items: center; gap: 8px; padding: 10px; background: #703B3B; border-top: 1px solid #703B3B; }
+.chat-input input { flex: 1; padding: 10px 12px; border-radius: 16px; border: 1px solid #703B3B; background: #fff7ea; }
+.input-actions { display: flex; gap: 10px; }
+.icon-btn { background: #e6b75e; border: 1px solid #cda353; border-radius: 50%; width: 28px; height: 28px; cursor: pointer; }
+
+/* About page */
+.about-text { font-size: 18px; line-height: 1.6; text-align: center; margin: 24px 0; }
+.about-container { max-width: 100%; margin: 0 auto; padding: 24px 16px; background: #A18D6D; color: #1f1f1f; min-height: 100vh; }
+
+/* About enhanced */
+.about-hero { background: #fff7ea; border: 1px solid #e8d6b2; border-radius: 12px; padding: 20px; margin: 16px auto; max-width: 960px; }
+.about-kicker { font-weight: 800; color: #703B3B; margin-bottom: 6px; text-align: center; }
+.about-lead { font-size: 20px; line-height: 1.7; text-align: center; margin: 0; }
+.about-section { max-width: 960px; margin: 20px auto; padding: 0 4px; }
+.about-h2 { font-size: 24px; margin: 8px 0 10px; text-align: center; font-weight: 800; }
+.about-h3 { font-size: 18px; margin: 6px 0 8px; font-weight: 800; }
+.about-card { background: #f8f6f2; border: 1px solid #e3ded5; border-radius: 12px; padding: 16px; }
+.about-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
+.about-disclaimer { background: #fde7e7; border-color: #f2c1c1; max-width: 960px; margin: 24px auto; }
+
+/* Auth forms */
+.auth-form { display: flex; flex-direction: column; gap: 12px; background: #f8f6f2; padding: 16px; border: 1px solid #e3ded5; border-radius: 8px; }
+.auth-form label { display: flex; flex-direction: column; gap: 6px; font-weight: 600; }
+.auth-form input { padding: 10px 12px; border: 1px solid #c9c3b8; border-radius: 6px; background: #fff; color: #1f1f1f; }
+.auth-btn { background: #703B3B; color: #fff; border: none; border-radius: 6px; padding: 10px 14px; cursor: pointer; font-weight: 700; }
+.auth-btn:disabled { opacity: 0.7; cursor: not-allowed; }
+.form-error { color: #a52828; background: #fde7e7; border: 1px solid #f2c1c1; padding: 8px 10px; border-radius: 6px; font-size: 14px; }
+
+/* Language selector */
+.header-right { display: flex; align-items: center; gap: 10px; }
+.lang-selector { display: flex; gap: 4px; background: rgba(255,255,255,0.12); border-radius: 20px; padding: 3px; }
+.lang-btn { background: transparent; border: none; color: #fff; font-size: 12px; font-weight: 600; padding: 4px 10px; border-radius: 16px; cursor: pointer; transition: background 0.2s; white-space: nowrap; }
+.lang-btn:hover { background: rgba(255,255,255,0.2); }
+.lang-btn.active { background: #fff; color: #703B3B; }

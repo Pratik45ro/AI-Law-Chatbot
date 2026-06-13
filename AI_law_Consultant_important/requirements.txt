@@ -1,0 +1,22 @@
+# === Core AI & NLP ===
+torch==2.9.0
+sentence-transformers==3.2.1
+faiss-cpu==1.12.0
+
+# === LangChain (allow resolver to pick compatible versions) ===
+langchain
+langchain-core
+langchain-community
+
+# === Document Handling ===
+pypdf==4.3.1
+
+# === Dependencies ===
+numpy==2.1.3
+pandas==2.2.3
+
+# === Utilities ===
+python-dotenv==1.0.1
+rich==13.9.3
+fastapi==0.115.5
+uvicorn==0.32.1
